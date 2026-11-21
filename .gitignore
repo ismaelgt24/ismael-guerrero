@@ -24,6 +24,9 @@ dist
 # turbo
 .turbo
 
+# codegraph
+.codegraph/
+
 # misc
 .DS_Store
 *.pem
