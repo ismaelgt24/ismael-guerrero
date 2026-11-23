@@ -51,7 +51,7 @@ function Navbar() {
         <ThemeToggle />
         <Sheet>
           <SheetTrigger asChild>
-            <Button variant="outline" size="icon" aria-label="Open Menu">
+            <Button variant="neutral" size="icon" aria-label="Open Menu">
               <Menu />
             </Button>
           </SheetTrigger>

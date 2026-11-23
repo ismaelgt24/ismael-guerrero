@@ -11,6 +11,8 @@ const buttonVariants = cva(
         default: "bg-primary text-primary-foreground hover:bg-primary/80",
         outline:
           "border-border bg-background hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50",
+        neutral:
+          "border-foreground/20 bg-background text-foreground hover:bg-muted/50 aria-expanded:bg-muted/50 focus-visible:border-foreground/30 focus-visible:ring-2 focus-visible:ring-foreground/20 dark:border-foreground/25 dark:hover:bg-muted/15 dark:aria-expanded:bg-muted/15 [-webkit-tap-highlight-color:transparent]",
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_5%)] aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
         ghost:
