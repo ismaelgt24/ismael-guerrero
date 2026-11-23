@@ -21,9 +21,6 @@ out/
 build
 dist
 
-# turbo
-.turbo
-
 # codegraph
 .codegraph/
 

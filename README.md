@@ -1,21 +1,33 @@
-# shadcn/ui monorepo template
+# Ismael Guerrero — Portfolio
 
-This is a Next.js monorepo template with shadcn/ui.
+Next.js 16 portfolio built with the App Router, Tailwind CSS v4 and shadcn/ui.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — production build
+- `npm run start` — serve the production build
+- `npm run lint` — run ESLint
+- `npm run typecheck` — run TypeScript
+- `npm run format` — format with Prettier
 
 ## Adding components
 
-To add components to your app, run the following command at the root of your `web` app:
+Run the shadcn CLI from the project root:
 
 ```bash
-pnpm dlx shadcn@latest add button -c apps/web
+npx shadcn@latest add button
 ```
 
-This will place the ui components in the `packages/ui/src/components` directory.
-
-## Using components
-
-To use the components in your app, import them from the `ui` package.
+Components are written to `components/ui` and imported via the `@/` alias:
 
 ```tsx
-import { Button } from "@workspace/ui/components/button";
+import { Button } from "@/components/ui/button"
 ```
