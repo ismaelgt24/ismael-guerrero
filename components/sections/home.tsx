@@ -24,7 +24,7 @@ export default function Home() {
   return (
     <section
       id="Home"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24 sm:mt-10 md:mt-1 md:pt-16"
+      className="relative flex min-h-screen items-center overflow-hidden pt-24 sm:mt-10 md:mt-1 md:pt-16 lg:pt-0"
     >
       {/* Background gradient accent */}
       <div className="bg-primary/10 pointer-events-none absolute -top-32 -left-32 h-80 w-80 rounded-full blur-3xl sm:h-96 sm:w-96" />
@@ -84,7 +84,7 @@ export default function Home() {
             <div className="flex w-full justify-normal items-stretch gap-3 pt-1 sm:flex-row sm:items-center md:gap-3 lg:gap-4">
               <Button
                 size="lg"
-                className="rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
+                className="text-white rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
               >
                 ¡Hablemos!
               </Button>
