@@ -12,7 +12,7 @@ type ThemeToggleProps = {
   className?: string
 }
 
-export function ThemeToggle({ variant = "ghost", className = "" }: ThemeToggleProps) {
+export function ThemeToggle({ variant = "neutral", className = "" }: ThemeToggleProps) {
   const toggleTheme = useThemeToggle()
 
   return (

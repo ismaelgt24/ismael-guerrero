@@ -1,5 +1,23 @@
 import { Button } from '@/components/ui/button';
+import { TypewriterText } from '@/components/ui/typewriter-text';
+import { WordRotate } from '@/components/ui/word-rotate';
 import { ArrowRight, Download, ExternalLink } from 'lucide-react';
+
+const roleWords = [
+  'Desarrollador Web',
+  'Full-Stack Developer',
+  'Frontend Engineer',
+  'Desarrollador de Software',
+];
+
+const productionPhrases = [
+  'llegan a producción',
+  'escalan sin fricción',
+  'resuelven problemas reales',
+  'se vuelven productos',
+  'hacen crecer negocios',
+  'nunca se quedan a medias'
+];
 
 export default function Home() {
   return (
@@ -16,7 +34,7 @@ export default function Home() {
             <div className="flex items-center space-x-3">
               <span className="bg-primary h-1.5 w-1.5 rounded-full"></span>
               <h2 className="text-primary text-sm font-semibold tracking-wider uppercase">
-                Desarrollador Web
+                <WordRotate words={roleWords} />
               </h2>
             </div>
 
@@ -30,9 +48,24 @@ export default function Home() {
             </h1>
 
           <h2 className="scroll-m-20 text-lg font-bold tracking-tight md:text-2xl lg:text-3xl mt-2">
-            <span>
-              <span className="mt-1">Creo aplicaciones que </span>
-              <span className="text-primary">Llegan a producción</span>
+            <span className="grid">
+              {productionPhrases.map((phrase) => (
+                <span
+                  key={phrase}
+                  aria-hidden
+                  className="invisible col-start-1 row-start-1"
+                >
+                  <span className="mt-1">Creo aplicaciones que {phrase}</span>
+                  <span className="ml-1 inline-block h-[0.85em] w-[2px] translate-y-[0.1em]" />
+                </span>
+              ))}
+              <span className="col-start-1 row-start-1">
+                <span className="mt-1">Creo aplicaciones que </span>
+                <TypewriterText
+                  phrases={productionPhrases}
+                  className="text-primary"
+                />
+              </span>
             </span>
           </h2>
 
