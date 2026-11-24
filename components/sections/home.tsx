@@ -1,136 +1,132 @@
 import { Button } from '@/components/ui/button';
 import { TypewriterText } from '@/components/ui/typewriter-text';
 import { WordRotate } from '@/components/ui/word-rotate';
-import { ArrowRight, Download, ExternalLink } from 'lucide-react';
+import { Download } from 'lucide-react';
 
 const roleWords = [
   'Desarrollador Web',
   'Full-Stack Developer',
   'Frontend Engineer',
+  'Backend Engineer',
   'Desarrollador de Software',
 ];
 
 const productionPhrases = [
   'llegan a producción',
   'escalan sin fricción',
-  'resuelven problemas reales',
+  'resuelven problemas',
   'se vuelven productos',
   'hacen crecer negocios',
-  'nunca se quedan a medias'
+  'nunca se quedan a medias',
 ];
 
 export default function Home() {
   return (
-    <div id="Home" className="relative overflow-hidden min-h-screen sm: mt-10 md:mt-1" >
+    <section
+      id="Home"
+      className="relative flex min-h-screen items-center overflow-hidden pt-24 sm:mt-10 md:mt-1 md:pt-16"
+    >
       {/* Background gradient accent */}
-      <div className="bg-primary/10 absolute -top-32 -left-32 h-96 w-96 rounded-full blur-3xl" />
-      <div className="bg-primary/5 absolute -right-32 -bottom-32 h-96 w-96 rounded-full blur-3xl" />
+      <div className="bg-primary/10 pointer-events-none absolute -top-32 -left-32 h-80 w-80 rounded-full blur-3xl sm:h-96 sm:w-96" />
+      <div className="bg-primary/5 pointer-events-none absolute -right-32 -bottom-32 h-80 w-80 rounded-full blur-3xl sm:h-96 sm:w-96" />
 
-      <div className="relative container mx-auto grid grid-cols-1 items-center gap-8 px-4 py-16 md:grid-cols-5 md:gap-12 md:py-20 lg:py-24 xl:gap-16 2xl:max-w-[1400px]">
-        {/* Text column - takes 3/5 on desktop, full on mobile */}
-        <div className="flex flex-col justify-center md:col-span-3 md:pr-6 xl:pr-12">
-          <div className="space-y-6 md:space-y-8">
-            {/* Label with dots */}
-            <div className="flex items-center space-x-3">
-              <span className="bg-primary h-1.5 w-1.5 rounded-full"></span>
-              <h2 className="text-primary text-sm font-semibold tracking-wider uppercase">
+      <div className="relative container mx-auto grid grid-cols-1 items-center gap-10 px-4 sm:px-6 md:grid-cols-12 md:gap-8 md:py-16 lg:gap-12 lg:py-20 xl:gap-16 2xl:max-w-[1400px]">
+        {/* Columna de texto: full en móvil, 7/12 desde tablet (md) */}
+        <div className="flex flex-col justify-center md:col-span-7 md:pr-2 lg:pr-6 xl:pr-10">
+          <div className="space-y-5 sm:space-y-6 lg:space-y-7">
+            {/* Label */}
+            <div className="flex items-center gap-3">
+              <span className="bg-primary h-2 w-2 shrink-0 rounded-full" />
+              <h2 className="text-primary text-sm font-semibold tracking-wider uppercase lg:text-base">
                 <WordRotate words={roleWords} />
               </h2>
             </div>
 
-            {/* Main heading with multi-line approach */}
-            <h1 className="scroll-m-20 mb-2 text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-              <span className="block scroll-m-20 text-xl font-bold tracking-tight md:text-3xl lg:text-4xl mt-2">Soy</span>
-                <span>
-                  <span className="text-primary">Ismael Guerrero</span>
-                  {/* <span>.</span> */}
+            {/* Heading principal */}
+            <h1 className="scroll-m-20 text-4xl font-bold tracking-tight sm:text-5xl md:text-4xl lg:text-5xl xl:text-6xl">
+              <span className="mb-1 block text-xl font-bold tracking-tight sm:text-2xl md:text-xl lg:text-2xl xl:text-3xl">
+                Soy
               </span>
+              <span className="text-primary">Ismael Guerrero</span>
             </h1>
 
-          <h2 className="scroll-m-20 text-lg font-bold tracking-tight md:text-2xl lg:text-3xl mt-2">
-            <span className="grid">
-              {productionPhrases.map((phrase) => (
-                <span
-                  key={phrase}
-                  aria-hidden
-                  className="invisible col-start-1 row-start-1"
-                >
-                  <span className="mt-1">Creo aplicaciones que {phrase}</span>
-                  <span className="ml-1 inline-block h-[0.85em] w-[2px] translate-y-[0.1em]" />
+            {/* Subtítulo animado */}
+            <h2 className="scroll-m-20 text-lg font-bold tracking-tight sm:text-xl md:text-lg lg:text-xl xl:text-2xl">
+              <span className="grid">
+                {productionPhrases.map((phrase) => (
+                  <span
+                    key={phrase}
+                    aria-hidden
+                    className="invisible col-start-1 row-start-1"
+                  >
+                    <span>Creo aplicaciones que {phrase}</span>
+                  </span>
+                ))}
+                <span className="col-start-1 row-start-1">
+                  <span>Creo aplicaciones que </span>
+                  <TypewriterText
+                    phrases={productionPhrases}
+                    className="text-primary"
+                  />
                 </span>
-              ))}
-              <span className="col-start-1 row-start-1">
-                <span className="mt-1">Creo aplicaciones que </span>
-                <TypewriterText
-                  phrases={productionPhrases}
-                  className="text-primary"
-                />
               </span>
-            </span>
-          </h2>
+            </h2>
 
-            {/* Description text */}
-            <p className="text-muted-foreground max-w-xl text-lg">
-              Me dedico al desarrollo web porque disfruto aterrizar ideas y resolver problemas reales con código. Construyo aplicaciones pensadas para durar: rápidas, agradables de usar y listas para crecer cuando el proyecto lo pida.
+            {/* Descripción */}
+            <p className="text-muted-foreground max-w-xl text-base leading-relaxed md:text-sm lg:text-base xl:text-lg">
+              Me dedico al desarrollo web porque disfruto aterrizar ideas y
+              resolver problemas reales con código. Construyo aplicaciones
+              pensadas para durar: rápidas, agradables de usar y listas para
+              crecer cuando el proyecto lo pida.
             </p>
 
-            {/* Featured clients section */}
-            {/* <div className="pt-2">
-              <p className="text-muted-foreground mb-3 text-sm font-medium">
-                TRUSTED BY
-              </p>
-              <div className="flex flex-wrap items-center gap-6">
-                <div className="text-muted-foreground/70 hover:text-foreground font-semibold transition-colors">
-                  STUDIO
-                </div>
-                <div className="text-muted-foreground/70 hover:text-foreground font-semibold transition-colors">
-                  ARTLAB
-                </div>
-                <div className="text-muted-foreground/70 hover:text-foreground font-semibold transition-colors">
-                  DESIGNCO
-                </div>
-                <div className="text-muted-foreground/70 hover:text-foreground font-semibold transition-colors">
-                  VISUALS+
-                </div>
-              </div>
-            </div> */}
-
-            {/* Call to action buttons */}
-            <div className="flex gap-4 sm:flex-row">
-              <Button size="lg" className="group p-5 text-md rounded-4xl">
+            {/* Botones */}
+            <div className="flex w-full justify-normal items-stretch gap-3 pt-1 sm:flex-row sm:items-center md:gap-3 lg:gap-4">
+              <Button
+                size="lg"
+                className="rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
+              >
                 ¡Hablemos!
-                {/* <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /> */}
               </Button>
 
-              <Button variant="ghost" size="lg" className="group p-5 text-md rounded-4xl">
-                Ver mi CV
-                <Download className="ml-2 h-4 w-4 opacity-70 transition-opacity group-hover:opacity-100" />
+              <Button
+                asChild
+                variant="neutral"
+                size="lg"
+                className="group rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
+              >
+                <a
+                  href="/CV_IsmaelGuerrero_ES.pdf"
+                  download="IsmaelGuerrero_CV.pdf"
+                  className="inline-flex items-center justify-center"
+                >
+                  Ver mi CV
+                  <Download className="ml-2 h-4 w-4 opacity-70 transition-opacity group-hover:opacity-100" />
+                </a>
               </Button>
             </div>
           </div>
         </div>
 
-        {/* Image column - takes 2/5 on desktop, full on mobile */}
-        <div className="relative flex aspect-[4/5] w-full items-center md:col-span-2 md:aspect-auto md:h-[600px]">
-          {/* Decorative element */}
-          <div className="border-primary/20 bg-background/50 absolute -top-6 -right-6 h-20 w-20 rounded-md border backdrop-blur-sm"></div>
+        {/* Columna de imagen: full centrada en móvil, 5/12 a la derecha desde tablet (md) */}
+        <div className="relative mx-auto w-full max-w-sm sm:max-w-md md:col-span-5 md:max-w-none">
+          {/* Adorno superior derecho */}
+          <div className="border-primary/20 bg-background/50 pointer-events-none absolute -top-4 -right-4 h-14 w-14 rounded-md border backdrop-blur-sm lg:-top-6 lg:-right-6 lg:h-20 lg:w-20" />
 
-          {/* Main image with frame */}
-          <div className="border-muted/30 bg-muted/10 relative z-10 h-full w-full overflow-hidden rounded-2xl border shadow-xl">
+          {/* Marco proporcional en todos los tamaños (sin altura fija que deforme en iPad) */}
+          <div className="border-muted/30 bg-muted/10 relative z-10 aspect-[4/5] w-full overflow-hidden rounded-2xl border shadow-xl">
             <img
-              // src="https://images.pixieset.com/820334621/03e29e4716510659f2e6492e028fcf62-large.jpg"
               src="/Home_Pic.png"
-              alt="Designer's workspace with contemporary design elements"
+              alt="Foto de Ismael Guerrero"
               className="h-full w-full object-cover object-[20%_25%]"
             />
-            {/* Gradient overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
           </div>
 
-          {/* Decorative element */}
-          <div className="border-primary/10 bg-background/50 absolute -bottom-6 -left-6 h-24 w-24 rounded-full border backdrop-blur-sm"></div>
+          {/* Adorno inferior izquierdo */}
+          <div className="border-primary/10 bg-background/50 pointer-events-none absolute -bottom-4 -left-4 h-16 w-16 rounded-full border backdrop-blur-sm lg:-bottom-6 lg:-left-6 lg:h-24 lg:w-24" />
         </div>
       </div>
-    </div>
+    </section>
   );
 }
