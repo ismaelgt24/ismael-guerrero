@@ -109,7 +109,7 @@ export default function Home() {
         </div>
 
         {/* Columna de imagen: full centrada en móvil, 5/12 a la derecha desde tablet (md) */}
-        <div className="relative mx-auto w-full max-w-sm sm:max-w-md md:col-span-5 md:max-w-none">
+        <div className="hidden md:block md:relative mx-auto w-full max-w-sm sm:max-w-md md:col-span-5 md:max-w-none">
           {/* Adorno superior derecho */}
           <div className="border-primary/20 bg-background/50 pointer-events-none absolute -top-4 -right-4 h-14 w-14 rounded-md border backdrop-blur-sm lg:-top-6 lg:-right-6 lg:h-20 lg:w-20" />
 

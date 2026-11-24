@@ -1,39 +1,32 @@
-import { AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Avatar } from '@/components/ui/avatar';
-import { Button } from '@/components/ui/button';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import Image from 'next/image';
 
 export default function AboutMe() {
   return (
-    <div className="container mx-auto px-4 py-24 md:px-6 lg:py-32 2xl:max-w-[1400px]">
-      {/* Grid */}
-      <div className="md:grid md:grid-cols-2 md:items-center md:gap-10 lg:gap-16">
-        <div className="mb-24 hidden sm:px-6 md:mb-0 md:block">
-          <div className="relative">
-            {/* <img
-              className="rounded-xl"
-              src="https://images.pixieset.com/820334621/6920b13d9ef95896a22613c8bcd32253-large.jpg"
-              alt="Avatar"
+    <section className="container mx-auto flex min-h-dvh flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:py-16 lg:py-20 2xl:max-w-[1400px]">
+      {/* Grid / Contenedor de alto completo */}
+      <div className="flex flex-1 flex-col md:grid md:flex-none md:my-auto md:grid-cols-2 md:items-center md:gap-10 lg:gap-16">
+        {/* Columna de imagen (visible desde md) */}
+        <div className="hidden md:block">
+          <div className="relative mx-auto w-full max-w-md">
+            <Image
+              src="/About_Me.jpg"
+              alt="Ismael Guerrero"
               width={500}
               height={600}
-            /> */}
-            <Image
-                src="/About_Me.jpg"
-                alt="Avatar"
-                width={500}
-                height={600}
-                className="rounded-xl h-150 w-125 object-cover object-bottom"
-              />
+              className="h-96 w-full rounded-xl object-cover object-bottom lg:h-[28rem] xl:h-[30rem]"
+            />
 
             {/* SVG Element */}
-            <div className="absolute start-0 bottom-0 -z-[1] -translate-x-14 translate-y-10">
+            <div className="pointer-events-none absolute bottom-0 start-0 -z-[1] -translate-x-6 translate-y-6 lg:-translate-x-8 lg:translate-y-8">
               <svg
-                className="text-muted-foreground h-auto max-w-40"
+                className="h-auto w-28 text-muted-foreground/60 lg:w-36 xl:w-40"
                 width="696"
                 height="653"
                 viewBox="0 0 696 653"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
               >
                 <circle cx="72.5" cy="29.5" r="29.5" fill="currentColor" />
                 <circle cx="171.5" cy="29.5" r="29.5" fill="currentColor" />
@@ -91,11 +84,11 @@ export default function AboutMe() {
         </div>
         {/* End Col */}
 
-        <div>
-          {/* Blockquote */}
-          {/* <blockquote className="relative"> */}
+        {/* Columna de texto */}
+        <div className="relative flex flex-1 flex-col justify-between gap-8 md:block md:flex-none md:gap-0">
+          <div className="relative my-auto pt-4 md:my-0 md:pt-0">
             <svg
-              className="text-muted-foreground/15 absolute start-0 top-0 size-24 -translate-x-8 -translate-y-4 transform"
+              className="pointer-events-none absolute start-0 top-0 size-16 -translate-x-3 -translate-y-1 text-muted-foreground/15 sm:size-20 md:size-24 md:-translate-x-8 md:-translate-y-4"
               width="16"
               height="16"
               viewBox="0 0 16 16"
@@ -110,44 +103,42 @@ export default function AboutMe() {
             </svg>
 
             <div className="relative z-10">
-              <h2 className="text-muted-foreground mb-3 text-3xl font-semibold tracking-wide">
+              <h2 className="mb-4 text-3xl font-bold tracking-tight text-primary sm:mb-5 sm:text-4xl lg:text-5xl xl:text-6xl">
                 Acerca de mi
               </h2>
 
-              <p className="text-md md:text-md md:leading-normal xl:text-xl">
-                Soy un ingeniero de software full-stack con sólida trayectoria en TypeScript, Node.js y React. Especializado en la
-construcción de aplicaciones escalables para entornos de producción y en la gestión de bases de datos
-relacionales utilizando Prisma, TypeORM y PostgreSQL. Comprometido con la excelencia técnica, manteniendo
-un fuerte enfoque en la entrega de código limpio, probado y mantenible.
+              <p className="text-base leading-relaxed text-foreground/90 sm:text-lg lg:text-xl">
+                Soy un ingeniero de software full-stack con sólida trayectoria en TypeScript, Node.js y React. Especializado en la construcción de aplicaciones escalables para entornos de producción y en la gestión de bases de datos relacionales utilizando Prisma, TypeORM y PostgreSQL. Comprometido con la excelencia técnica, manteniendo un fuerte enfoque en la entrega de código limpio, probado y mantenible.
               </p>
             </div>
+          </div>
 
-            <footer className="mt-6">
-              <div className="flex items-center">
-                <div className="shrink-0 md:hidden">
-                  <Avatar className="size-20">
-                    <AvatarImage
-                      src="/About_Me.jpg"
-                      alt="Ismael's Avatar"
-                      className="object-cover object-bottom"
-                    />
-                    <AvatarFallback>CN</AvatarFallback>
-                  </Avatar>
+          <footer className="pt-2 md:mt-8 md:pt-0">
+            <div className="flex items-center">
+              <div className="shrink-0 md:hidden">
+                <Avatar className="size-16 sm:size-20">
+                  <AvatarImage
+                    src="/About_Me.jpg"
+                    alt="Ismael's Avatar"
+                    className="object-cover object-bottom"
+                  />
+                  <AvatarFallback>IG</AvatarFallback>
+                </Avatar>
+              </div>
+              <div className="ms-3.5 sm:ms-4 md:ms-0">
+                <div className="text-base font-semibold sm:text-lg lg:text-xl xl:text-2xl">
+                  Ismael Guerrero
                 </div>
-                <div className="ms-4 md:ms-0">
-                  <div className="text-base font-semibold">Ismael Guerrero</div>
-                  <div className="text-muted-foreground text-xs">
-                    Desarrollador de Software
-                  </div>
+                <div className="text-sm text-muted-foreground sm:text-base lg:text-lg">
+                  Desarrollador de Software
                 </div>
               </div>
-            </footer>
-          {/* </blockquote> */}
-          {/* End Blockquote */}
+            </div>
+          </footer>
         </div>
         {/* End Col */}
       </div>
       {/* End Grid */}
-    </div>
+    </section>
   );
 }
