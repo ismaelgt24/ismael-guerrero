@@ -12,17 +12,17 @@ type ThemeToggleProps = {
   className?: string
 }
 
-export function ThemeToggle({ variant = "neutral", className = "" }: ThemeToggleProps) {
+export function ThemeToggle({ variant = "ghost", className = "" }: ThemeToggleProps) {
   const toggleTheme = useThemeToggle()
 
   return (
     <Button
       type="button"
       variant={variant}
-      size="icon"
+      size="icon-lg"
       onClick={toggleTheme}
       aria-label="Toggle theme"
-      className={cn("relative", className)}
+      className={cn("relative rounded-4xl", className)}
     >
       <Sun className="size-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
       <Moon className="absolute size-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
