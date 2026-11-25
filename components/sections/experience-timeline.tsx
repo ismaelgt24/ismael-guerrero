@@ -43,7 +43,7 @@ export default function ExperienceTimeline() {
             2+ Años de experiencia en desarrollo de software
           </h2>
           <p className="text-md mx-auto mt-3 max-w-lg text-muted-foreground md:text-lg">
-            Productos reales y equipos multidisciplinarios.
+            Trabajando en productos junto a equipos multidisciplinarios.
           </p>
         </div>
 
