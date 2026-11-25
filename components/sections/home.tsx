@@ -24,7 +24,7 @@ export default function Home() {
   return (
     <section
       id="Home"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24 sm:mt-10 md:mt-1 md:pt-16 lg:pt-0"
+      className="relative flex min-h-screen items-center overflow-hidden md:pt-24 sm:mt-10 md:mt-1 lg:pt-0"
     >
       {/* Background gradient accent */}
       <div className="bg-primary/10 pointer-events-none absolute -top-32 -left-32 h-80 w-80 rounded-full blur-3xl sm:h-96 sm:w-96" />
