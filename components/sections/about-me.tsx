@@ -1,11 +1,39 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
+
+const technologies = [
+  'TypeScript',
+  'Python',
+//   'C++',
+  'SQL',
+  'React',
+  'Next.js',
+  'Vue',
+  'NestJS',
+  'Express',
+  'Node.js',
+  'Prisma ORM',
+  'TypeORM',
+  'PostgreSQL',
+  'OracleSQL',
+  'MongoDB',
+  'Redis',
+  'Git',
+  'Docker',
+//   'Jest',
+//   'OpenCode',
+//   'Postman',
+//   'Sanity',
+//   'MinIO',
+//   'Amazon S3',
+];
 
 export default function AboutMe() {
   return (
     <section id="AboutMe" className="container mx-auto flex min-h-dvh flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:py-16 lg:py-20 2xl:max-w-[1400px]">
       {/* Grid / Contenedor de alto completo */}
-      <div className="flex flex-1 flex-col md:grid md:flex-none md:my-auto md:grid-cols-2 md:items-center md:gap-10 lg:gap-16">
+      <div className="flex flex-1 flex-col justify-center gap-6 md:grid md:flex-none md:my-auto md:grid-cols-2 md:items-center md:gap-10 lg:gap-16">
         {/* Columna de imagen (visible desde md) */}
         <div className="hidden md:block">
           <div className="relative mx-auto w-full max-w-md">
@@ -85,13 +113,37 @@ export default function AboutMe() {
         {/* End Col */}
 
         {/* Columna de texto */}
-        <div className="relative flex flex-1 flex-col justify-center gap-6 md:block md:flex-none md:gap-0">
-          <div className="relative pt-4 md:pt-0">
-            <div className="relative z-10">
+        <div className="relative flex flex-col justify-center gap-6 md:block md:flex-none md:gap-0">
+          <div className=" relative pt-4 md:pt-0">
+            <div className="flex flex-col gap-6 relative z-10">
               {/* Título: agrandado solo en móvil (text-4xl), mantiene sm:text-4xl en adelante */}
-              <h2 className="mb-4 text-5xl font-bold tracking-tight text-primary sm:mb-5 sm:text-6xl lg:text-5xl xl:text-6xl">
+              <h2 className="hidden md:block mb-4 text-5xl font-bold tracking-tight text-primary sm:mb-5 sm:text-6xl lg:text-5xl xl:text-6xl">
                 Acerca de mi
               </h2>
+
+              
+            <footer className="flex flex-col md:hidden gap-7 md:mt-8">
+                <div className="flex items-center">
+                <div className="shrink-0 md:hidden">
+                    <Avatar className=" size-30 sm:size-28">
+                    <AvatarImage
+                        src="/About_Me.jpg"
+                        alt="Ismael's Avatar"
+                        className="object-cover object-[50%_95%]"
+                    />
+                    <AvatarFallback className="text-2xl sm:text-3xl">IG</AvatarFallback>
+                    </Avatar>
+                </div>
+                <div className="flex-row ms-4 sm:ms-5 md:ms-0">
+                    <div className="text-primary text-2xl font-bold sm:text-3xl xl:text-2xl">
+                    Ismael Guerrero
+                    </div>
+                    <div className="font-bold text-md text-muted-foreground">
+                    Desarrollador de Software
+                    </div>                
+                </div>
+                </div>
+            </footer>
 
               {/* Párrafo principal: agrandado solo en móvil (text-lg), mantiene sm:text-lg en adelante */}
               <p className="text-lg leading-relaxed text-foreground/90 sm:text-lg lg:text-xl">
@@ -100,33 +152,18 @@ export default function AboutMe() {
             </div>
           </div>
 
-          <footer className="md:mt-8">
-            <div className="flex items-center">
-              <div className="shrink-0 md:hidden">
-                {/* Avatar más grande en móvil (size-20) y en sm (size-24) */}
-                <Avatar className="size-30 sm:size-28">
-                <AvatarImage
-                    src="/About_Me.jpg"
-                    alt="Ismael's Avatar"
-                    className="object-cover object-[50%_95%]"
-                />
-                <AvatarFallback className="text-2xl sm:text-3xl">IG</AvatarFallback>
-                </Avatar>
-              </div>
-              <div className="ms-4 sm:ms-5 md:ms-0">
-                {/* Nombre: más grande en móvil (text-xl) y en sm (text-2xl) */}
-                <div className="text-xl font-bold sm:text-2xl xl:text-2xl">
-                  Ismael Guerrero
+            <div className="w-full md:col-span-2">
+                <div className="flex flex-wrap gap-2">
+                    {technologies.map((tech) => (
+                    <Badge key={tech} variant="primary">
+                        {tech}
+                    </Badge>
+                    ))}
                 </div>
-                {/* Rol / descripción del perfil: más grande en móvil (text-lg) y en sm (text-xl) */}
-                <div className="font-bold text-lg text-muted-foreground sm:text-xl lg:text-lg">
-                  Desarrollador de Software
-                </div>
-              </div>
             </div>
-          </footer>
+          {/* </footer>  */}
         </div>
-        {/* End Col */}
+
       </div>
       {/* End Grid */}
     </section>
