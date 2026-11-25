@@ -149,10 +149,8 @@ export default function AboutMe() {
               <p className="text-lg leading-relaxed text-foreground/90 sm:text-lg lg:text-xl">
                 Soy un ingeniero de software full-stack con sólida trayectoria en TypeScript, Node.js y React. Especializado en la construcción de aplicaciones escalables para entornos de producción y en la gestión de bases de datos relacionales utilizando Prisma, TypeORM y PostgreSQL. Comprometido con la excelencia técnica, manteniendo un fuerte enfoque en la entrega de código limpio, probado y mantenible.
               </p>
-            </div>
-          </div>
 
-            <div className="w-full md:col-span-2">
+                          <div className="w-full md:col-span-2">
                 <div className="flex flex-wrap gap-2">
                     {technologies.map((tech) => (
                     <Badge key={tech} variant="primary">
@@ -161,6 +159,8 @@ export default function AboutMe() {
                     ))}
                 </div>
             </div>
+            </div>
+          </div>
           {/* </footer>  */}
         </div>
 
