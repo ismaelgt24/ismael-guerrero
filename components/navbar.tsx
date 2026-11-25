@@ -11,7 +11,7 @@ const navItems = [
   },
   {
     title: 'Acerca de mí',
-    href: '#',
+    href: '#AboutMe',
   },
   {
     title: 'Experiencia',

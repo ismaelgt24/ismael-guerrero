@@ -1,5 +1,6 @@
 import { Badge } from "@/components/ui/badge"
 import { cn } from "@/lib/utils"
+import { Separator } from "@/components/ui/separator"
 
 const events: {
   year: string
@@ -35,13 +36,13 @@ const events: {
 
 export default function ExperienceTimeline() {
   return (
-    <section className="flex w-full items-center justify-center bg-background px-6 py-16 text-foreground">
-      <div className="mx-auto w-full max-w-3xl">
+    <section id="Experience" className="flex w-full items-center justify-center bg-background px-6 py-16 text-foreground">
+      <div className="mx-auto w-full max-w-3xl lg:max-w-4xl">
         <div className="mb-14 text-center">
-          <h2 className="font-heading text-2xl md:text-3xl font-bold tracking-tight">
+          <h2 className="font-heading text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight">
             2+ Años de experiencia en desarrollo de software
           </h2>
-          <p className="text-md mx-auto mt-3 max-w-lg text-muted-foreground">
+          <p className="text-md mx-auto mt-3 max-w-lg text-muted-foreground md:text-lg">
             Productos reales y equipos multidisciplinarios.
           </p>
         </div>
@@ -78,16 +79,17 @@ export default function ExperienceTimeline() {
                       !right && "md:justify-end"
                     )}
                   >
-                    <span className="font-mono text-sm font-semibold tabular-nums">
+                    <span className="font-mono text-sm font-semibold tabular-nums md:text-base">
                       {event.year}
                     </span>
                     
                   </div>
-                  <h3 className="mt-2 font-heading text-base font-semibold">
+                  <Badge variant="secondary">{event.tag}</Badge>
+                  <h3 className="mt-2 font-heading text-base font-semibold md:text-xl lg:text-2xl">
                     {event.title}
                   </h3>
-                  <Badge variant="secondary">{event.tag}</Badge>
-                  <p className="mt-1.5 text-sm/relaxed text-muted-foreground">
+                  <Separator className="my-2" />
+                  <p className="mt-1.5 text-sm/relaxed text-muted-foreground md:text-base/relaxed lg:text-lg/relaxed">
                     {event.copy}
                   </p>
                 </div>
