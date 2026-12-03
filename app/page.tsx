@@ -4,6 +4,7 @@ import  AboutMe from "@/components/sections/about-me"
 import  Skills from "@/components/sections/skills"
 import ExperienceTimeline from "@/components/sections/experience-timeline"
 import Myprojects from "@/components/sections/projects"
+import ContactMe from "@/components/sections/contact-me"
 
 export default function Page() {
   return (
@@ -13,6 +14,7 @@ export default function Page() {
       < Skills />
       < ExperienceTimeline />
       < Myprojects />
+      < ContactMe />
       < Footer />
     </>
   )
