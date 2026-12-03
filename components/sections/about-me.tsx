@@ -1,35 +1,140 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Badge } from '@/components/ui/badge';
+import TechPeriodicTable from '@/components/sections/tech-periodic-table';
 import Image from 'next/image';
-
-const technologies = [
-  'TypeScript',
-  'Python',
-//   'C++',
-  'SQL',
-  'React',
-  'Next.js',
-  'Vue',
-  'NestJS',
-  'Express',
-  'Node.js',
-  'Prisma ORM',
-  'TypeORM',
-  'PostgreSQL',
-  'OracleSQL',
-  'MongoDB',
-  'Redis',
-  'Git',
-  'Docker',
-//   'Jest',
-//   'OpenCode',
-//   'Postman',
-//   'Sanity',
-//   'MinIO',
-//   'Amazon S3',
-];
+import { Badge } from '../ui/badge';
+import type { TechFamily } from '@/lib/techs';
 
 export default function AboutMe() {
+
+    type Tech = {
+  atomicNumber: number
+  symbol: string
+  name: string
+  family: TechFamily
+  summary: string
+}
+
+const TECHS: Tech[] = [
+  {
+    atomicNumber: 1,
+    symbol: "Ts",
+    name: "TypeScript",
+    family: "Frontend",
+    summary: "Tipado estricto para aplicaciones escalables.",
+  },
+  {
+    atomicNumber: 2,
+    symbol: "Py",
+    name: "Python",
+    family: "Backend",
+    summary: "Scripts, procesamiento de datos y automatización.",
+  },
+  {
+    atomicNumber: 3,
+    symbol: "Sq",
+    name: "SQL",
+    family: "Database",
+    summary: "Consultas y modelado de datos relacionales.",
+  },
+  {
+    atomicNumber: 4,
+    symbol: "Rc",
+    name: "React",
+    family: "Frontend",
+    summary: "Interfaces modulares y componentes interactivos.",
+  },
+  {
+    atomicNumber: 5,
+    symbol: "Nx",
+    name: "Next.js",
+    family: "Frontend",
+    summary: "App Router, SSR y arquitectura full-stack.",
+  },
+  {
+    atomicNumber: 6,
+    symbol: "Vu",
+    name: "Vue",
+    family: "Frontend",
+    summary: "Componentes reactivos y Single-File Components.",
+  },
+  {
+    atomicNumber: 7,
+    symbol: "Ns",
+    name: "NestJS",
+    family: "Backend",
+    summary: "APIs estructuradas y arquitectura modular.",
+  },
+  {
+    atomicNumber: 8,
+    symbol: "Ex",
+    name: "Express",
+    family: "Backend",
+    summary: "Servicios HTTP ligeros y flexibles.",
+  },
+  {
+    atomicNumber: 9,
+    symbol: "Nd",
+    name: "Node.js",
+    family: "Backend",
+    summary: "Runtime de servidor en JavaScript y TypeScript.",
+  },
+  {
+    atomicNumber: 10,
+    symbol: "Pm",
+    name: "Prisma ORM",
+    family: "Database",
+    summary: "Consultas tipadas y migraciones limpias.",
+  },
+  {
+    atomicNumber: 11,
+    symbol: "To",
+    name: "TypeORM",
+    family: "Database",
+    summary: "Entidades y mapeo objeto-relacional.",
+  },
+  {
+    atomicNumber: 12,
+    symbol: "Pg",
+    name: "PostgreSQL",
+    family: "Database",
+    summary: "Relacional robusto, integridad y consultas avanzadas.",
+  },
+  {
+    atomicNumber: 13,
+    symbol: "Or",
+    name: "OracleSQL",
+    family: "Database",
+    summary: "Consultas enterprise y procedimientos almacenados.",
+  },
+  {
+    atomicNumber: 14,
+    symbol: "Mg",
+    name: "MongoDB",
+    family: "Database",
+    summary: "Documentos flexibles y escalabilidad horizontal.",
+  },
+  {
+    atomicNumber: 15,
+    symbol: "Rd",
+    name: "Redis",
+    family: "Database",
+    summary: "Caché en memoria y respuestas de baja latencia.",
+  },
+  {
+    atomicNumber: 16,
+    symbol: "Gt",
+    name: "Git",
+    family: "DevOps & Tools",
+    summary: "Control de versiones y flujos colaborativos.",
+  },
+  {
+    atomicNumber: 17,
+    symbol: "Dk",
+    name: "Docker",
+    family: "DevOps & Tools",
+    summary: "Contenedores y entornos reproducibles.",
+  },
+]
   return (
     <section id="AboutMe" className="container mx-auto flex min-h-dvh flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:py-16 lg:py-20 2xl:max-w-[1400px]">
       {/* Grid / Contenedor de alto completo */}
@@ -150,14 +255,15 @@ export default function AboutMe() {
                 Soy un ingeniero de software full-stack con sólida trayectoria en TypeScript, Node.js y React. Especializado en la construcción de aplicaciones escalables para entornos de producción y en la gestión de bases de datos relacionales utilizando Prisma, TypeORM y PostgreSQL. Comprometido con la excelencia técnica, manteniendo un fuerte enfoque en la entrega de código limpio, probado y mantenible.
               </p>
 
-                          <div className="w-full md:col-span-2">
-                <div className="flex flex-wrap gap-2">
-                    {technologies.map((tech) => (
-                    <Badge key={tech} variant="primary">
-                        {tech}
+              {/* <TechPeriodicTable /> */}
+                                        <div className="w-full md:col-span-2">
+                {/* <div className="flex flex-wrap gap-2">
+                    {TECHS.map((tech) => (
+                    <Badge key={tech.atomicNumber} variant="primary">
+                        {tech.name}
                     </Badge>
                     ))}
-                </div>
+                </div> */}
             </div>
             </div>
           </div>

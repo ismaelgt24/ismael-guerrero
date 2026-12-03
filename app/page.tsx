@@ -1,7 +1,7 @@
-import { Button } from "@/components/ui/button"
 import  Home from "@/components/sections/home"
 import {Footer} from "@/components/sections/footer"
 import  AboutMe from "@/components/sections/about-me"
+import  Skills from "@/components/sections/skills"
 import ExperienceTimeline from "@/components/sections/experience-timeline"
 
 export default function Page() {
@@ -9,6 +9,7 @@ export default function Page() {
     <>
       < Home />
       < AboutMe />
+      < Skills />
       < ExperienceTimeline />
       < Footer />
     </>
