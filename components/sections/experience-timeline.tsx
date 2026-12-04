@@ -36,10 +36,20 @@ const events: {
 
 export default function ExperienceTimeline() {
   return (
-    <section id="Experience" className="flex w-full items-center justify-center bg-background px-6 py-16 text-foreground">
+    <section 
+    id="Experience" 
+    className="container mx-auto flex flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:min-h-dvh md:py-16 lg:py-20 2xl:max-w-[1400px]"
+    >
+          <h2 
+          className="text-primary md:text-sm font-semibold tracking-wider uppercase lg:text-base mb-6 md:mb-8"
+          >
+            Mi experiencia
+          </h2>
       <div className="mx-auto w-full max-w-3xl lg:max-w-4xl">
         <div className="mb-14 text-center">
-          <h2 className="font-heading text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight">
+          <h2 
+          className="font-heading text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight"
+          >
             2+ Años de experiencia en desarrollo de software
           </h2>
           <p className="text-md mx-auto mt-3 max-w-lg text-muted-foreground md:text-lg">
@@ -84,11 +94,11 @@ export default function ExperienceTimeline() {
                     </span>
                     
                   </div>
-                  <Badge variant="secondary">{event.tag}</Badge>
                   <h3 className="mt-2 font-heading text-base font-semibold md:text-xl lg:text-2xl">
                     {event.title}
                   </h3>
                   <Separator className="my-2" />
+                  <Badge variant="secondary">{event.tag}</Badge>
                   <p className="mt-1.5 text-sm/relaxed text-muted-foreground md:text-base/relaxed lg:text-lg/relaxed">
                     {event.copy}
                   </p>
