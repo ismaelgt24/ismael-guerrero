@@ -9,7 +9,7 @@ export default function AboutMe() {
     <section
       id="AboutMe"
       aria-labelledby="about-title"
-      className="container mx-auto flex scroll-mt-20 flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:min-h-dvh md:py-16 lg:py-20 2xl:max-w-[1400px]"
+      className="container mx-auto flex flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:min-h-dvh md:py-16 lg:py-20 2xl:max-w-[1400px]"
     >
       <h2
         // id="about-title"
