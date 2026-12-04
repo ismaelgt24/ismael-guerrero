@@ -52,7 +52,7 @@ export default function MyProjects() {
           return (
             <article
               key={project.title}
-              className="overflow-hidden rounded-2xl border border-border/40 bg-muted/10"
+              className="overflow-hidden rounded-2xl border border-border/40 bg-muted/10 lg:mx-auto lg:w-3/4"
             >
               {/* Window chrome */}
               <div className="flex items-center gap-1.5 border-b border-border/40 bg-foreground/[0.03] px-4 py-2.5">
@@ -72,7 +72,7 @@ export default function MyProjects() {
                 alt={project.imageAlt}
                 width={1867}
                 height={901}
-                sizes="(min-width: 1536px) 1352px, (min-width: 1280px) 1232px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 2rem)"
+                sizes="(min-width: 1536px) 1014px, (min-width: 1280px) calc(75vw - 2.25rem), (min-width: 1024px) calc(75vw - 2.25rem), (min-width: 768px) calc(100vw - 3rem), calc(100vw - 2rem)"
                 className="h-auto w-full"
               />
 
