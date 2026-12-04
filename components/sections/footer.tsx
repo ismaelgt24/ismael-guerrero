@@ -17,10 +17,11 @@ const socialLinks = [
 
 export function Footer() {
 	return (
-		<footer className="bg-background w-full border-t border-t-foreground/10 dark:border-t-foreground/20">
-			<div className="container mx-auto flex flex-col items-center gap-1.5 px-4 py-8 text-center 2xl:max-w-[1400px]">
+		<footer className="bg-background overflow-x-clip mx-auto px-4 sm:px-6 w-full border-t border-t-foreground/10 dark:border-t-foreground/20">
+            {/* className="container mx-auto flex flex-col overflow-x-clip " */}
+			<div className="container flex flex-row overflow-x-clip mx-auto px-4 sm:px-6 w-full justify-between items-center gap-1.5 px-4 py-8 text-center 2xl:max-w-[1400px]">
 				{/* Nombre con el logo, igual que en el Navbar */}
-				<a
+				{/* <a
 					href="#"
 					className="[&_svg]:text-primary inline-flex items-center text-2xl/none font-bold leading-none tracking-tight whitespace-nowrap"
 				>
@@ -29,8 +30,12 @@ export function Footer() {
 					<ChevronRight className="size-7" />
 				</a>
 
-				<p className="text-muted-foreground text-sm">Desarrollador de Software</p>
+				<p className="text-muted-foreground text-sm">Desarrollador de Software</p> */}
 
+				<p className="text-muted-foreground text-xs">
+					&copy; {new Date().getFullYear()} Ismael Guerrero. Todos los
+					derechos reservados.
+				</p>
 				{/* Redes sociales */}
 				<div className="flex items-center gap-2">
 					{socialLinks.map(({ href, label, icon: Icon }) => (
@@ -47,10 +52,6 @@ export function Footer() {
 					))}
 				</div>
 
-				<p className="text-muted-foreground text-xs">
-					&copy; {new Date().getFullYear()} Ismael Guerrero. Todos los
-					derechos reservados.
-				</p>
 			</div>
 		</footer>
 	);
