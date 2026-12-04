@@ -2,6 +2,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { Download } from 'lucide-react';
+import Marquee06 from '../shadcn-space/marquee/marquee-06';
 
 export default function AboutMe() {
   return (
@@ -11,7 +12,7 @@ export default function AboutMe() {
       className="container mx-auto flex scroll-mt-20 flex-col overflow-x-clip px-4 py-8 sm:px-6 sm:py-12 md:min-h-dvh md:py-16 lg:py-20 2xl:max-w-[1400px]"
     >
       <h2
-        id="about-title"
+        // id="about-title"
         className="text-primary text-sm font-semibold tracking-wider uppercase lg:text-base mb-6 md:mb-8"
       >
         Acerca de mí
@@ -129,21 +130,11 @@ export default function AboutMe() {
               </p>
 
               <div className="flex w-full flex-wrap items-stretch gap-3 pt-1 sm:flex-row sm:items-center lg:gap-4">
+
                 <Button
                   asChild
                   size="lg"
                   className="text-white rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
-                >
-                  <a href="#Skills" className="inline-flex items-center justify-center">
-                    Ver habilidades
-                  </a>
-                </Button>
-
-                <Button
-                  asChild
-                  variant="neutral"
-                  size="lg"
-                  className="group rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
                 >
                   <a
                     href="/CV_IsmaelGuerrero_ES.pdf"

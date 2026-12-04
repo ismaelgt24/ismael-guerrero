@@ -38,10 +38,6 @@ const navItems = [
     href: '#AboutMe',
   },
   {
-    title: 'Habilidades',
-    href: '#Skills',
-  },
-  {
     title: 'Experiencia',
     href: '#Experience',
   },
