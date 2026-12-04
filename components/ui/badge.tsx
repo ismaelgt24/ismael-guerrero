@@ -18,6 +18,8 @@ const badgeVariants = cva(
         outline: "border-border text-foreground",
         muted:
           "border-border/60 bg-muted/40 text-foreground/90 hover:border-primary/40 hover:bg-primary/10 hover:text-primary",
+        quiet:
+          "border-foreground/10 bg-foreground/[0.05] text-foreground/80",
       },
     },
     defaultVariants: {
