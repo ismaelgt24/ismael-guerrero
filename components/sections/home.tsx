@@ -114,11 +114,16 @@ export default function Home() {
           <div className="border-primary/20 bg-background/50 pointer-events-none absolute -top-4 -right-4 h-14 w-14 rounded-md border backdrop-blur-sm lg:-top-6 lg:-right-6 lg:h-20 lg:w-20" />
 
           {/* Marco proporcional en todos los tamaños (sin altura fija que deforme en iPad) */}
-          <div className="border-muted/30 bg-muted/10 relative z-10 aspect-[4/5] w-full overflow-hidden rounded-2xl border shadow-xl">
+          <div className="border-muted/30 bg-muted/10 relative z-10 aspect-[4/5] w-full overflow-hidden rounded-4xl border shadow-xl">
             <img
-              src="/Home_Pic.png"
+              src="/avatar/dark_avatar.png"
               alt="Foto de Ismael Guerrero"
-              className="h-full w-full object-cover object-[20%_25%]"
+              className="hidden dark:block  h-full w-full object-cover object-[20%_25%]"
+            />
+            <img
+              src="/avatar/light_avatar.png"
+              alt="Foto de Ismael Guerrero"
+              className="block dark:hidden h-full w-full object-cover object-[20%_25%]"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
           </div>
