@@ -59,7 +59,7 @@ const rowOne: Integration[] = [
   { name: "MySQL", category: "Base de datos", icon: MysqlOriginal, tint: "bg-purple-500/10" },
   { name: "GitHub", category: "Control de versiones", icon: GithubOriginal, tint: "bg-muted" },
   { name: "Linux", category: "SO", icon: LinuxOriginal, tint: "bg-purple-500/10" },
-  { name: "Supabase", category: "BBase de datos", icon: SupabaseOriginal, tint: "bg-purple-500/10" },
+  { name: "Supabase", category: "Base de datos", icon: SupabaseOriginal, tint: "bg-purple-500/10" },
   { name: "Jest", category: "Testing", icon: JestPlain, tint: "bg-red-500/10" },
 ];
 
