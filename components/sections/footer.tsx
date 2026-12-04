@@ -19,7 +19,7 @@ export function Footer() {
 	return (
 		<footer className="bg-background overflow-x-clip mx-auto px-4 sm:px-6 w-full border-t border-t-foreground/10 dark:border-t-foreground/20">
             {/* className="container mx-auto flex flex-col overflow-x-clip " */}
-			<div className="container flex flex-row overflow-x-clip mx-auto px-4 sm:px-6 w-full justify-between items-center gap-1.5 px-4 py-8 text-center 2xl:max-w-[1400px]">
+			<div className="container flex flex-col md:flex-row overflow-x-clip mx-auto px-4 sm:px-6 w-full justify-between items-center gap-3 md:gap-1.5 px-4 py-8 text-center 2xl:max-w-[1400px]">
 				{/* Nombre con el logo, igual que en el Navbar */}
 				{/* <a
 					href="#"
