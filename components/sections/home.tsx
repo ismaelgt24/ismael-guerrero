@@ -83,10 +83,16 @@ export default function Home() {
             {/* Botones */}
             <div className="flex w-full justify-normal items-stretch gap-3 pt-1 sm:flex-row sm:items-center md:gap-3 lg:gap-4">
               <Button
+                asChild
                 size="lg"
                 className="text-white rounded-4xl px-5 py-5 text-sm lg:px-6 lg:text-base"
               >
+                <a
+                  href="#Contact"
+                  className="inline-flex items-center justify-center"
+                >
                 ¡Hablemos!
+                </a>
               </Button>
 
               <Button

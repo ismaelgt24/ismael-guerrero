@@ -4,12 +4,12 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const socialLinks = [
 	{
-		href: "https://www.linkedin.com",
+		href: "https://www.linkedin.com/in/ismaelgt24",
 		label: "LinkedIn",
 		icon: LinkedinIcon,
 	},
 	{
-		href: "https://github.com",
+		href: "https://github.com/ismaelgt24",
 		label: "GitHub",
 		icon: GithubIcon,
 	},

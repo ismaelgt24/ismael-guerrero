@@ -71,15 +71,18 @@ export default function ContactMe() {
       <h2 className="mb-3 text-sm font-semibold tracking-wider text-primary uppercase lg:text-base">
         Contáctame
       </h2>
-      <div className="mx-auto max-w-lg">
-        <div className="mb-8 text-center md:mb-10">
-          <p className="mx-auto max-w-md text-muted-foreground md:text-lg">
+          <h3 className="text-center text-4xl font-bold tracking-tight sm:text-4xl md:text-5xl">
+            ¿Tienes un proyecto en mente?
+          </h3>
+      <div className="mx-auto mt-5 max-w-lg w-ful">
+        <div className="flex flex-col gap-2 text-center mb-8 md:mb-6 w-full">
+          <p className="mx-auto max-w-md text-muted-foreground text-lg md:text-xl">
             Me encantaría saber de ti. Rellena el formulario y te responderé lo
             antes posible.
           </p>
         </div>
 
-        <Card className="border-border/40">
+        <Card className="border-border/40 bg-muted dark:border-foreground/10 dark:bg-[color-mix(in_oklch,var(--background),var(--foreground)_5%)]">
           <CardContent>
             <form
               className="space-y-5 md:space-y-6"
@@ -102,7 +105,7 @@ export default function ContactMe() {
                   name="name"
                   placeholder="Tu nombre"
                   autoComplete="name"
-                  className="dark:bg-white/[0.02] border-foreground/20 dark:border-foreground/30 placeholder:text-foreground/30"
+                  className="bg-white text-foreground border-foreground/20 placeholder:text-foreground/50 dark:border-background dark:bg-foreground dark:text-background dark:placeholder:text-background/60"
                   required
                 />
               </div>
@@ -117,7 +120,7 @@ export default function ContactMe() {
                   type="email"
                   placeholder="Tu correo electrónico"
                   autoComplete="email"
-                  className="dark:bg-white/[0.02] border-foreground/20 dark:border-foreground/30 placeholder:text-foreground/30"
+                  className="bg-white text-foreground border-foreground/20 placeholder:text-foreground/50 dark:border-background dark:bg-foreground dark:text-background dark:placeholder:text-background/60"
                   required
                 />
               </div>
@@ -132,14 +135,14 @@ export default function ContactMe() {
                   rows={5}
                   placeholder="Escribe tu mensaje..."
                   required
-                  className="resize-none dark:bg-white/[0.02] border-foreground/20 dark:border-foreground/30 placeholder:text-foreground/30"
+                  className="resize-none bg-white text-foreground border-foreground/20 placeholder:text-foreground/50 dark:border-background dark:bg-foreground dark:text-background dark:placeholder:text-background/60"
                 />
               </div>
 
               <div className="w-full flex justify-center items-center gap-2.5">
               <Button
                 type="submit"
-                  className="w-full shrink-0 rounded-4xl px-5 text-sm text-white focus-visible:ring-foreground sm:w-auto lg:px-6"
+                  className=" shrink-0 rounded-4xl px-5 text-sm text-white focus-visible:ring-foreground sm:w-auto lg:px-6"
                 disabled={isSending}
                 aria-busy={isSending}
               >
