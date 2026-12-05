@@ -84,7 +84,7 @@ function IntegrationTile({ item }: { item: Integration }) {
   const IconComponent = item.icon;
 
   return (
-    <div className="bg-background flex w-52 items-center gap-3 rounded-xl border border-border p-3">
+    <div className="bg-background flex w-52 items-center gap-3 rounded-xl border border-secondary/80 p-3">
       <span className={cn("flex size-10 shrink-0 items-center justify-center rounded-lg", item.tint)}>
         <IconComponent className="size-6" />
       </span>
